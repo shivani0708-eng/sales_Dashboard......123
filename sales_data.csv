@@ -1,0 +1,11 @@
+Date,Product,Category,Region,Quantity,Price
+2025-01-01,Laptop,Electronics,North,5,50000
+2025-01-02,Mouse,Electronics,South,20,800
+2025-01-03,Keyboard,Electronics,East,15,1500
+2025-01-04,Chair,Furniture,West,10,4000
+2025-01-05,Table,Furniture,North,6,8000
+2025-01-06,Laptop,Electronics,East,8,50000
+2025-01-07,Mouse,Electronics,West,25,800
+2025-01-08,Chair,Furniture,South,12,4000
+2025-01-09,Keyboard,Electronics,North,18,1500
+2025-01-10,Table,Furniture,East,5,8000
